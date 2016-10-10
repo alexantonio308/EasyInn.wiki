@@ -1,0 +1,77 @@
+Welcome to the EasyInn wiki!
+
+----Hotel:
+-Nome
++Endereço*
+-Telefone
+-e-mail
+-Capacidade
+
+Cliente:
+- Nome
+- Data de Nascimento
+- Tel
+- Nacionalidade
+- CPF
+- sexo
+- email
++Endereco*
+Hospede:
++Cliente
+
+---Serviço:
+-nome
+
+Reservas:
++Cliente*
+-Numero da reserva
+-data_da_reservar*
+-numero_pessoas
+-entrada_prevista
+-saída_prevista
+-estado(não entendir)
+
+QuartosSimples:
+-NúmeroDoQuarto*
+-Quantidade_pessoas
+-Banheiros
+-quanidade_de_camas*
+-Tv
+-Vetilador
+
+
+QuartosViP:
+-NúmeroDoQuarto*
+-Quantidade_pessoas
+-Banheiros
+-quanidade_de_camas*
+-Tv
+-Ar Condicionado*
+-Frigobar*
+-Suite*
+
+Vagas:
++QuartosSimples
++QuartoVIp
+
+Preços:
+-Início
+-Fim
+-pessoas
+-Preço
+
+Fatura:
+-CPF
+ValorTotal:
+Pago:
+
+Empregado:
+-nome
+-função
+
+Endereco:
+-rua
+-Bairro
+-cidade
+-cep
+-estado
